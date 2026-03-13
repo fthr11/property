@@ -3,7 +3,7 @@ import { MapPin } from "lucide-react";
 
 interface PropertyProps {
     image: string;
-    category: "Apartment" | "House" | "Villa";
+    category: "Apartment" | "House" | "Villa" | "Minimalist House" | "Modern House";
     status: "Rent" | "Sale";
     location: string;
     name: string;
